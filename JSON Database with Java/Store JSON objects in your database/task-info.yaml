@@ -1,0 +1,36 @@
+type: edu
+files:
+  - name: src/client/Main.java
+    visible: true
+    learner_created: false
+  - name: src/server/Main.java
+    visible: true
+    learner_created: false
+  - name: test/JsonDatabaseTest.java
+    visible: true
+    learner_created: false
+  - name: test/JsonFinder.java
+    visible: true
+    learner_created: false
+  - name: test/JsonRequestBuilder.java
+    visible: true
+    learner_created: false
+  - name: src/server/Database.java
+    visible: true
+    learner_created: true
+  - name: src/common/Response.java
+    visible: true
+    learner_created: true
+  - name: src/common/Request.java
+    visible: true
+    learner_created: true
+  - name: src/server/data/db.json
+    visible: true
+    learner_created: true
+feedback_link: https://hyperskill.org/projects/65/stages/353/implement#comment
+status: Solved
+feedback:
+  message: Well done! You've finished the project. Select a new project on <a href="https://hyperskill.org/projects">Hyperskill</a>
+    to continue learning.
+  time: "Mon, 28 Dec 2026 00:31:57 UTC"
+record: -1
